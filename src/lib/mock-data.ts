@@ -1,0 +1,126 @@
+import type { Product } from './types';
+
+const offerEndDate = new Date();
+offerEndDate.setDate(offerEndDate.getDate() + 3);
+const offerEndDateString = offerEndDate.toISOString();
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Silk Blend Blouse',
+    brand: 'Aurelia',
+    price: 175.0,
+    originalPrice: 250.0,
+    offerEndDate: offerEndDateString,
+    images: [
+      { src: 'https://static.zara.net/assets/public/412c/e5d1/35a144628fbb/cba3c301cf2c/01063312800-000-e1/01063312800-000-e1.jpg?ts=1754985851997&w=503', alt: 'Silk Blend Blouse Front', 'data-ai-hint': 'silk blouse' },
+      { src: 'https://placehold.co/600x800/FFFFFF/000000.png', alt: 'Silk Blend Blouse Back', 'data-ai-hint': 'fashion detail' },
+    ],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Ivory', 'Black'],
+    description: 'An elegant blouse made from a luxurious silk blend, featuring a relaxed fit and subtle sheen.',
+    sku: 'AUR-SLK-BLS-IVR-S',
+  },
+  {
+    id: '2',
+    name: 'Tailored Wool Trousers',
+    brand: 'Verano',
+    price: 220.0,
+    images: [
+      { src: 'https://static.zara.net/assets/public/aba7/d678/b6f94c31b427/eedd4c1c7e35/04048410427-e1/04048410427-e1.jpg?ts=1738841336910&w=503', alt: 'Tailored Wool Trousers Front', 'data-ai-hint': 'wool trousers' },
+      { src: 'https://placehold.co/600x800/dddddd/000000.png', alt: 'Tailored Wool Trousers Detail', 'data-ai-hint': 'fabric texture' },
+    ],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Charcoal', 'Navy'],
+    description: 'Perfectly tailored trousers crafted from premium Italian wool. A timeless addition to your wardrobe.',
+    sku: 'VRN-WL-TRS-CHR-M',
+  },
+  {
+    id: '3',
+    name: 'Cashmere Knit Sweater',
+    brand: 'Lusso',
+    price: 350.0,
+    images: [
+      { src: 'https://static.zara.net/assets/public/e7a0/5718/086c4d39b457/9684145ad402/06085286069-e1/06085286069-e1.jpg?ts=1754399518500&w=503', alt: 'Cashmere Knit Sweater Front', 'data-ai-hint': 'cashmere sweater' },
+      { src: 'https://placehold.co/600x800/f0f0f0/000000.png', alt: 'Cashmere Knit Sweater Detail', 'data-ai-hint': 'knit detail' },
+    ],
+    sizes: ['S', 'M', 'L'],
+    colors: ['Heather Grey', 'Oatmeal'],
+    description: 'Indulge in the softness of pure cashmere. This sweater features a classic crew neck and ribbed trims.',
+    sku: 'LSO-CSH-SWT-GRY-L',
+  },
+  {
+    id: '4',
+    name: 'The Minimalist Trench',
+    brand: 'Aurelia',
+    price: 450.0,
+    originalPrice: 525.0,
+    offerEndDate: offerEndDateString,
+    images: [
+      { src: 'https://static.zara.net/assets/public/1662/d7fc/3a8244978a1d/42a4424c9aa2/04365420822-e1/04365420822-e1.jpg?ts=1738841337155&w=503', alt: 'The Minimalist Trench', 'data-ai-hint': 'trench coat' },
+      { src: 'https://placehold.co/600x800/e9e9e9/000000.png', alt: 'The Minimalist Trench Detail', 'data-ai-hint': 'coat detail' },
+    ],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Beige', 'Black'],
+    description: 'A modern take on the classic trench coat, designed with clean lines and a water-resistant fabric.',
+    sku: 'AUR-TRC-MNT-BGE-M',
+  },
+  {
+    id: '5',
+    name: 'Leather Crossbody Bag',
+    brand: 'Artisan',
+    price: 295.0,
+    images: [
+      { src: 'https://static.zara.net/assets/public/ae6e/1000/6792494cb2f0/d088fca7d118/05669776444-e1/05669776444-e1.jpg?ts=1750928706632&w=503', alt: 'Leather Crossbody Bag', 'data-ai-hint': 'leather bag' },
+      { src: 'https://placehold.co/600x800/e6e6e6/000000.png', alt: 'Leather Crossbody Bag Open', 'data-ai-hint': 'bag interior' },
+    ],
+    sizes: ['One Size'],
+    colors: ['Tan', 'Black'],
+    description: 'Handcrafted from full-grain leather, this crossbody bag is both stylish and functional, perfect for everyday use.',
+    sku: 'ART-LTH-CBG-TAN-OS',
+  },
+  {
+    id: '6',
+    name: 'Pleated Midi Skirt',
+    brand: 'Verano',
+    price: 190.0,
+    images: [
+      { src: 'https://static.zara.net/assets/public/69b7/5631/ccc0408580eb/4a2fdbdaf021/02521309711-e1/02521309711-e1.jpg?ts=1753260641720&w=503', alt: 'Pleated Midi Skirt', 'data-ai-hint': 'pleated skirt' },
+      { src: 'https://placehold.co/600x800/e4e4e4/000000.png', alt: 'Pleated Midi Skirt Fabric', 'data-ai-hint': 'fabric flow' },
+    ],
+    sizes: ['S', 'M', 'L'],
+    colors: ['Emerald Green', 'Dusty Rose'],
+    description: 'A beautifully fluid midi skirt with sharp pleats that create elegant movement with every step.',
+    sku: 'VRN-PLT-SKT-EMR-M',
+  },
+  {
+    id: '7',
+    name: 'Linen Button-Down Shirt',
+    brand: 'Lusso',
+    price: 150.0,
+    images: [
+      { src: 'https://static.zara.net/assets/public/f47c/27bd/e057437181ac/d24ef192fc9b/01063310403-e1/01063310403-e1.jpg?ts=1740473421151&w=503', alt: 'Linen Button-Down Shirt', 'data-ai-hint': 'linen shirt' },
+      { src: 'https://placehold.co/600x800/d2d2d2/000000.png', alt: 'Linen Button-Down Shirt Cuff', 'data-ai-hint': 'shirt cuff' },
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['White', 'Sky Blue'],
+    description: 'Stay cool and comfortable in this breathable linen shirt. A versatile staple for warm weather.',
+    sku: 'LSO-LIN-SHT-WHT-S',
+  },
+  {
+    id: '8',
+    name: 'Suede Ankle Boots',
+    brand: 'Artisan',
+    price: 375.0,
+    originalPrice: 425.0,
+    offerEndDate: offerEndDateString,
+    images: [
+      { src: 'https://static.zara.net/assets/public/aba7/d678/b6f94c31b427/eedd4c1c7e35/04048410427-e1/04048410427-e1.jpg?ts=1738841336910&w=503', alt: 'Suede Ankle Boots', 'data-ai-hint': 'suede boots' },
+      { src: 'https://placehold.co/600x800/c0c0c0/000000.png', alt: 'Suede Ankle Boots Heel Detail', 'data-ai-hint': 'boot heel' },
+    ],
+    sizes: ['6', '7', '8', '9'],
+    colors: ['Taupe', 'Chocolate'],
+    description: 'Expertly crafted suede ankle boots with a comfortable block heel and timeless silhouette.',
+    sku: 'ART-SUE-BOT-TPE-8',
+  },
+];
